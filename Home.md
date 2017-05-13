@@ -1,7 +1,6 @@
 Welcome to the CamCraft-Core-Version-1.0 wiki!
 
-**/corever**
-Shows the version of the skript.
+Here you will find all the commands that come with this core.
 
 
 
