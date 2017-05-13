@@ -3,11 +3,5 @@ Welcome to the CamCraft-Core-Version-1.0 wiki!
 **/corever**
 Shows the version of the skript.
 
-**/global <text>**
-Makes a global announcement.
-
-**/globala <text>**
-Makes a global announcement and makes a title on all players screen.
-
 
 
