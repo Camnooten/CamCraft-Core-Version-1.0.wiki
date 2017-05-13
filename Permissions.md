@@ -31,3 +31,22 @@
     `- cc.vanishsee`
     `- groupmanager.*`
     `- skript.*`
+
+**Builder**
+`    - cc.ban`
+    `- cc.clear`
+    `- cc.fly`
+    `- cc.gamemode`
+    `- cc.heal`
+    `- cc.kick`
+    `- cc.rain`
+    `- cc.rank`
+    `- cc.staffmode`
+    `- cc.teleport`
+    `- cc.vanish`
+    `- cc.vanishsee`
+    `- groupmanager.*`
+    `- rank.builder`
+    `- skript.*`
+**HB**
+**Developer**
